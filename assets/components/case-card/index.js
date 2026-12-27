@@ -1,3 +1,8 @@
+const caseCardScript = Array.from(document.scripts).find((script) => script.src.includes('/case-card/index.js'));
+const caseCardStylesheet = caseCardScript
+  ? new URL('./styles.css', caseCardScript.src).href
+  : new URL('./styles.css', window.location.href).href;
+
 class CaseCard extends HTMLElement {
   constructor() {
     super();
@@ -5,7 +10,7 @@ class CaseCard extends HTMLElement {
 
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/assets/components/case-card/styles.css';
+    link.href = caseCardStylesheet;
     this.shadowRoot.appendChild(link);
   }
 

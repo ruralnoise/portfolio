@@ -1,0 +1,163 @@
+@font-face {
+	font-family: "Magnit Sans";
+	src: url("../../assets/fonts/MagnitSans-Medium.ttf") format("truetype");
+	font-weight: 500;
+	font-display: swap;
+}
+@font-face {
+	font-family: "Magnit Sans";
+	src: url("../../assets/fonts/MagnitSans-Bold.ttf") format("truetype");
+	font-weight: 700;
+	font-display: swap;
+}
+
+.call-demo {
+	width: 100%;
+	display: grid;
+	grid-template-columns: minmax(0, 360px) minmax(0, 430px);
+	justify-content: center;
+	align-items: center;
+	gap: clamp(24px, 5vw, 80px);
+	padding: clamp(24px, 5vw, 72px);
+	background: #f1f1f1;
+	color: #18221e;
+}
+.call-demo * { color: inherit; }
+.call-demo [hidden] { display: none; }
+.call-stage { width: min(100%, 360px); justify-self: center; }
+.call-viewport { width: 100%; aspect-ratio: 9 / 16; overflow: hidden; }
+.call-phone {
+	width: 360px;
+	height: 640px;
+	transform: scale(var(--call-scale, 1));
+	transform-origin: top left;
+	overflow: hidden;
+	background: #f5f5f4;
+	color: #3b3a3a;
+	font: 500 16px/20px "Magnit Sans", sans-serif;
+	text-align: left;
+	letter-spacing: 0;
+	color-scheme: light;
+}
+.call-phone * { font-family: inherit; letter-spacing: inherit; }
+.call-phone img { display: block; }
+.call-phone button { cursor: pointer; font-size: inherit; font-weight: inherit; line-height: inherit; }
+.call-demo button:focus-visible, .call-log:focus-visible { outline: 2px solid #315ae3; outline-offset: -2px; }
+.call-caption { margin-top: 14px; font-size: 14px; line-height: 1.4; color: #515653; }
+.call-order { height: 100%; }
+.call-statusbar, .call-heading, .call-tabs, .call-info, .call-goods, .call-footer, .call-navbar, .call-dialer { background: white; }
+.call-statusbar {
+	height: 32px;
+	padding: 8px 24px 4px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font: 500 14px/20px Roboto, Arial, sans-serif;
+	letter-spacing: .14px;
+}
+.call-statusbar span { display: flex; align-items: center; }
+.call-statusbar img + img { margin-left: -1px; }
+.call-statusbar img:last-child { margin-left: 5px; }
+.call-banner, .call-heading, .call-heading strong, .call-order-timer, .call-tabs, .call-info, .call-quantity, .call-price, .call-price span, .call-action, .call-navbar, .call-sheet-heading, .call-sheet-heading span, .call-controls, .call-controls button span {
+	display: flex;
+	align-items: center;
+}
+.call-banner { width: 100%; height: 44px; gap: 8px; padding: 0 16px; background: #529301; color: white; }
+.call-banner b, .call-order-timer { margin-left: auto; }
+.call-heading { height: 52px; padding: 2px 16px 10px 8px; gap: 8px; }
+.call-heading strong { line-height: 24px; gap: 4px; }
+.call-heading span { display: block; font-size: 14px; line-height: 16px; }
+.call-order-timer { background: #529301; color: white; border-radius: 8px; padding: 4px 8px; gap: 1px; }
+.call-tabs { height: 40px; justify-content: space-between; text-align: center; color: #747372; }
+.call-tabs span { width: 112px; align-self: stretch; padding-top: 8px; }
+.call-tabs span:nth-child(2) { color: #3b3a3a; border-bottom: 2px solid #eb1000; }
+.call-info, .call-goods { margin-top: 4px; border-radius: 16px; }
+.call-info { height: 68px; padding: 0 16px; gap: 16px; }
+.call-info img { align-self: flex-start; margin-top: 12px; }
+.call-info small, .call-note small { display: block; margin-top: 4px; font-size: 14px; line-height: 16px; }
+.call-goods { padding: 12px 16px; }
+.call-goods h3 { font-size: 18px; line-height: 24px; font-weight: 700; }
+.call-product { display: flex; gap: 12px; margin-top: 2px; padding: 8px 0; }
+.call-details { flex: 1; min-width: 0; }
+.call-quantity, .call-price { justify-content: space-between; font-size: 12px; line-height: 14px; color: #747372; }
+.call-quantity span { border-radius: 100px; padding: 4px 8px; background: #bd4f01; color: white; }
+.call-details p { margin-block: 4px; font-size: 14px; line-height: 16px; }
+.call-price span { gap: 2px; }
+.call-footer { position: absolute; bottom: 42px; width: 100%; padding: 12px 16px; border-top: 1px solid #f0f0ef; box-shadow: 0 -5px 12px rgb(0 0 0 / 4%); }
+.call-action { width: 100%; height: 48px; justify-content: center; gap: 8px; background: #eb1000; color: white; border-radius: 12px; }
+.call-navbar { position: absolute; bottom: 0; width: 100%; height: 42px; justify-content: center; }
+.call-shade { position: absolute; inset: 0; background: rgb(0 0 0 / 48%); }
+.call-dialer {
+	position: absolute;
+	inset: auto 0 42px;
+	height: 264px;
+	border-radius: 16px 16px 0 0;
+	text-align: center;
+}
+.call-sheet-heading { height: 44px; justify-content: center; color: #747372; }
+.call-sheet-heading span { gap: 8px; }
+.call-connection i { width: 20px; height: 20px; border: 2px solid #dededd; border-top-color: #747372; border-radius: 50%; }
+.call-collapse { position: absolute; right: 6px; top: 6px; background: transparent; }
+.call-client { padding: 8px 16px 0; }
+.call-client strong, .call-client b { display: block; }
+.call-client b { margin-top: 4px; font-size: 18px; line-height: 22px; }
+.call-note { padding: 12px 16px; margin-top: 4px; }
+.call-note small { color: #747372; }
+.call-controls { justify-content: space-between; padding: 16px 24px; }
+.call-controls button { display: flex; flex-direction: column; align-items: center; width: 48px; background: transparent; font-size: 12px; line-height: 14px; white-space: nowrap; }
+.call-controls button span { justify-content: center; width: 48px; height: 48px; margin-bottom: 4px; background: #f0f0ef; border-radius: 50%; }
+.call-controls button[aria-pressed="true"] span { background: #3b3a3a; }
+.call-controls button[aria-pressed="true"] img { filter: brightness(0) invert(1); }
+.call-controls .call-end span { background: #eb1000; }
+.call-dialogue h3 { font-size: 22px; line-height: 1.2; }
+.call-prompt { font-size: 14px; line-height: 1.45; color: #56605a; }
+
+.call-dialogue {
+	display: grid;
+	grid-template-rows: auto minmax(0, 1fr);
+	gap: 16px;
+	height: 390px;
+	min-width: 0;
+}
+.call-prompt, .call-log { grid-area: 2 / 1; }
+.call-log {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	overflow-y: auto;
+	padding: 0 6px 4px 0;
+}
+.call-log p {
+	align-self: flex-start;
+	max-width: 88%;
+	padding: 10px 14px;
+	background: #fff;
+	border-radius: 14px 14px 14px 3px;
+	font-size: 15px;
+	line-height: 1.35;
+}
+.call-log .client {
+	align-self: flex-end;
+	background: #dce8e1;
+	border-radius: 14px 14px 3px 14px;
+}
+.call-log small {
+	display: block;
+	margin-bottom: 3px;
+	color: #4c5a51;
+	font-size: 12px;
+}
+@media (prefers-reduced-motion: no-preference) {
+	.call-log p { animation: call-reply 180ms ease-out; }
+	@keyframes call-reply {
+		from { opacity: 0; transform: translateY(4px); }
+	}
+	.call-connection i { animation: call-spin .9s linear infinite; }
+	.call-dialer { animation: call-sheet-in .18s ease-out; }
+	@keyframes call-spin { to { transform: rotate(1turn); } }
+	@keyframes call-sheet-in { from { transform: translateY(24px); opacity: 0; } }
+}
+@media (max-width: 680px) {
+	.call-demo { grid-template-columns: minmax(0, 1fr); padding: 20px 12px; }
+	.call-dialogue { width: min(100%, 360px); height: 285px; justify-self: center; }
+}

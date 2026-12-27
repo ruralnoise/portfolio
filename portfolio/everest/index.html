@@ -1,16 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 
 <head>
-	<title>Витя Медведев</title>
+	<title>Compel — Витя Медведев</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-	<link rel="icon" href="/assets/img/photo.png" />
-	<link rel="stylesheet" href="/assets/css/global.css">
-	<link rel="stylesheet" href="/assets/css/case.css">
-	<link rel="stylesheet" href="/assets/css/image-zoom.css">
-	<script defer src="/assets/js/image-zoom.js"></script>
-	<script defer src="/assets/js/backToTop.js"></script>
+	<link rel="icon" href="../../assets/img/photo.png" />
+	<link rel="stylesheet" href="../../assets/css/global.css">
+	<link rel="stylesheet" href="../../assets/css/case.css">
+	<link rel="stylesheet" href="../../assets/css/image-zoom.css">
+	<script src="../../assets/js/theme.js"></script>
+	<link rel="stylesheet" href="../../assets/css/case-experiment.css">
+	<script defer src="../../assets/js/backToTop.js"></script>
+	<script defer src="../../assets/js/image-zoom.js"></script>
+	<script defer src="../../assets/js/scrollReveal.js"></script>
+	<script defer src="../../assets/js/projectIconTilt.js"></script>
+	<script defer src="../../assets/js/caseProjectNav.js"></script>
 	<!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -27,6 +32,7 @@
 </head>
 
 <body>
+	<button class="theme-toggle" type="button" aria-label="Переключить тему"></button>
 	<button type="button" class="back-to-top">
 		<svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 			<path
@@ -35,135 +41,133 @@
 		</svg>
 		Наверх
 	</button>
-	<section>
-		<header>
-			<a href="/portfolio" class="back">
-				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-					<path
-						d="M6.44408 10.904L10.8742 7.41924L9.62616 5.88525L1.99854 11.8852L9.62615 17.8853L10.8742 16.3513L6.44405 12.8664H21.0002V10.904H6.44408Z"
-						fill="#717C8D" />
-				</svg>
-				Назад
-			</a>
-			<div class="top">
-				<img src="/assets/img/everest.png" alt="Logo">
-				<div class="title">
-					<h1>Everest — Compel</h1>
-					<p>Web, 2020</p>
+	<main class="case-page">
+		<nav class="case-nav" aria-label="Навигация по портфолио">
+			<a href="../" class="back">Все проекты</a>
+		</nav>
+		<header class="case-hero">
+			<div class="case-hero__mark case-hero__mark--transparent"><img src="./img/compel.png" width="180" height="180" alt=""></div>
+			<div class="case-hero__meta"><span>Web</span><span>B2C</span><span>2020</span></div>
+			<h1>Compel</h1>
+			<p class="case-hero__lead">Сервис заказа электронных компонентов и модулей</p>
+		</header>
+
+		<section class="mini-case" aria-labelledby="engineer-service">
+			<header class="mini-case__header">
+				<h2 id="engineer-service">Веб-сервис для инженеров</h2>
+				<p>Нужно было автоматизировать заказ компонентов для разработки электроники у компании «Компэл». Основная проблема заключалась в том, что клиент тратил много времени на оформление заказа, а менеджер — на его обработку. Над проектом я работал в составе команды продуктовых дизайнеров из агентства Everest Media</p>
+				<div class="case-awards">
+					<span class="case-awards__medals" aria-hidden="true">
+						<img src="https://tagline.ru/medal-tagline-awards-2022-silver.svg?1" alt="" width="40" height="40">
+						<img src="https://tagline.ru/medal-tagline-awards-2022-bronze.svg?1" alt="" width="40" height="40">
+					</span>
+					<p>На <a href="https://tagline.ru/everest/cases/muljtiservisnaya-platforma-ccss-dlya-zakaza-elektronnyh-komponentov-so-vsego-mira/" target="_blank" rel="noopener">Tagline Awards 2022</a> платформа получила серебро в номинации «Лучшая работа с highload» и бронзу в номинации «Лучший MVP-сайт»</p>
+				</div>
+			</header>
+
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3>Начинаем заказ</h3>
+					<p>Нужно ввести базовые параметры заказа и платы. От них зависит набор параметров на следующих этапах</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel1.png" width="3050" height="1740" alt="Выбор названия нового модуля" loading="lazy">
 				</div>
 			</div>
-			<p>
-				Сервис заказа электронных компонентов и модулей. <br>Над проектом я работал в составе команды продуктовых дизайнеров из агентства Everest Media
-			</p>
-		</header>
-		<article>
-			<h2>Задача</h2>
-			<p>
-Автоматизировать процесс заказа компонентов для разработки электроники у компании Компэл
-			</p>
-		</article>
-		<article>
-			<h2>Проблема</h2>
-			<p>
-Долгое оформление заказа клиентом и такая же долгая обработка заказа менеджером. <br>Много просчётов и ошибок при подготовке предложений клиенту		</p>
-		</article>
-		<article>
-			<h2>Идея</h2>
-			<p>
-Создать сервис для последовательной обработки заказа: получить список, предложить варианты и аналоги с ценами, сделат расчёт и предложить оформить заказ
-			</p>
-		</article>
-		<article>
-			<h2>Моя роль</h2>
-			<ul>
-				<li>Сбор требований от заказчика</li>
-				<li>Ревью с другими дизайнерами и представителями компании-заказчика</li>
-				<li>UX-проектирование</li>
-				<li>Юзабилити тестирования на действующих оффлайн-клиентах</li>
-				<li>Дизайн</li>
-				<li>Передача в разработку</li>
-			</ul>
-		</article>
 
-		<article class="gap-24">
-			<h2>Решение</h2>
-			<div>
-				<h3>Начинаем заказ</h3>
-				<p>
-					Нужно ввести базовые параметры заказа и платы. От них зависит набор параметров далее
-				</p>
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3>Параметры</h3>
+					<p>Настройка занимает от четырёх до шести шагов. Их количество зависит от параметров, выбранных на предыдущем этапе</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel2.png" width="3050" height="1740" alt="Выбор цвета маски для слоёв печатной платы" loading="lazy">
+				</div>
 			</div>
-			<img class="fullsize" src="./img/1.png" data-zoom-image>
-			<div>
-				<h3>Параметры</h3>
-				<p>
-					В 4-6 шагов. Зависит от выбора параметров на предыдущем этапе
-				</p>
-			</div>
-			<img class="fullsize" src="./img/2.png" data-zoom-image>
-			<div>
-				<h3>Ещё параметры</h3>
-				<p>
-					На этапах разная информация. По-своему визуализирована, чтобы разница между шагами считывалась сразу.<br>Контролы подобраны по контексту
-				</p>
-			</div>
-			<img class="fullsize" src="./img/3.png" data-zoom-image>
-			<div>
-				<h3>Подтверждаем</h3>
-				<p>
-					Параметров на нескольких этапах много. Лучше дать возможность перепроверить себя, чтобы заказать то что нужно.<br>Плюс иногда только в конце мы можем определить ошибки или сказать, что временно мы не можем сделать такое изделие
-				</p>
-			</div>
-			<img class="fullsize" src="./img/4.png" data-zoom-image>
-			<div>
-				<h3>Платы в других сервисах</h3>
-				<p>
-					Печатные платы могут быть этапом в процессах по другим заказам, более масштабным.<br>Тогда платы выглядят немного иначе: больше, с другим набором параметров, поскольку процессы сложнее и количество важных взаимосвязей больше
-				</p>
-			</div>
-			<img class="fullsize" src="./img/5.png" data-zoom-image>
 
-			<img class="fullsize" src="./img/6.png" data-zoom-image>
-			<div>
-				<h3>После плат</h3>
-				<p>
-				Если сервис не только про платы, а скорее про целое изделие продолжаем загрузкой файла с нужными компонентами (резисторы, транзисторы и т.д.)
-				</p>
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3>Ещё параметры</h3>
+					<p>На каждом этапе информация представлена по-своему, чтобы разница между шагами считывалась сразу. Элементы управления подобраны с учётом контекста</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel3.png" width="3050" height="1740" alt="Настройка ширины проводников и зазоров" loading="lazy">
+				</div>
 			</div>
-			<img class="fullsize" src="./img/7.png" data-zoom-image>
-			<div>
-				<h3>Проверка файла</h3>
-				<p>
-					Файл — табличка из Exel. Если все значения указаны в нужных столбцах, то мы сможем подобрать всё правильно. Для этого нужно перепроверить себя и сопоставить столбцы, если это не удалось сделать сервису
-				</p>
-			</div>
-			<img class="fullsize" src="./img/8.png" data-zoom-image>
-			<div>
-				<h3>Подтверждаем</h3>
-				<p>
-					Принятие решения происходит отдельно по каждой строке. На каждую строку предлагаем до 5 наиболее подходящих альтернатив — тут можно заменить наше основное предложение на другое или отказаться от него. Тогда клиент получит вместе с заказом перечень компонентов, которые мы ему не поставим
-				</p>
-			</div>
-			<img class="fullsize" src="./img/9.png" data-zoom-image>
-			<div>
-				<h3>Нужно заполнить всё</h3>
-				<p>
-					Решение должно быть по всем строкам. Иначе будет нельзя перейти к оформлению заказа. <br>Принимать решения в моменте не обязательно, заказ хранится как черновик.  Но в таком случае вернувшись сюда, какие-то строки нужно будет проверить снова, поскольку может изменится цена, доступное количество или срок
-				</p>
-			</div>
-			<img class="fullsize" src="./img/10.png" data-zoom-image>
 
-		</article>
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3>Подтверждаем</h3>
+					<p>Параметров много, поэтому перед оформлением заказа стоит их перепроверить. Иногда только на этом этапе мы можем обнаружить ошибку или сообщить, что временно не можем изготовить такое изделие</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel4.png" width="3050" height="1740" alt="Проверка параметров с предупреждением об ошибке в ширине платы" loading="lazy">
+				</div>
+			</div>
 
-		<a href="/portfolio" class="button fullsize">
-			К списку кейсов
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3>Платы в других сервисах</h3>
+					<p>Заказ печатных плат может быть одним из этапов более крупного заказа. Тогда платы выглядят немного иначе: они крупнее, а набор параметров отличается, поскольку сам процесс сложнее и в нём больше взаимосвязей</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel5.png" width="3050" height="1740" alt="Настройка механической обработки и раскладки плат в панели" loading="lazy">
+				</div>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel6.png" width="3050" height="1740" alt="Настройка толщины фольги и платы со схемой слоёв" loading="lazy">
+				</div>
+			</div>
+
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3>После плат</h3>
+					<p>Если заказ включает целое изделие, после настройки плат нужно загрузить файл со списком компонентов (резисторов, транзисторов и т. д.)</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel7.png" width="3050" height="1740" alt="Ход загрузки файла спецификации компонентов" loading="lazy">
+				</div>
+			</div>
+
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3>Проверка файла</h3>
+					<p>Файл со списком компонентов — это таблица Excel. Чтобы сервис правильно подобрал компоненты, нужно проверить, верно ли он распознал столбцы. Если какие-то столбцы не удалось сопоставить автоматически, это можно сделать вручную</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel8.png" width="3050" height="1740" alt="Сопоставление столбцов спецификации с полями сервиса" loading="lazy">
+				</div>
+			</div>
+
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3>Подтверждаем</h3>
+					<p>Решение принимают отдельно по каждой строке. Для каждой позиции предлагаем до пяти подходящих альтернатив. Клиент может заменить основной вариант другим или отказаться от позиции. Вместе с заказом он получит перечень компонентов, которые мы ему не поставим</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel9.png" width="3050" height="1740" alt="Выбор предложенного компонента для подтверждения спецификации" loading="lazy">
+				</div>
+			</div>
+
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3>Нужно заполнить всё</h3>
+					<p>Перейти к оформлению заказа можно, когда по каждой строке принято решение. Заказ сохраняется как черновик, поэтому к нему можно вернуться позже. В этом случае некоторые строки придётся проверить ещё раз: цена, доступное количество или срок поставки могут измениться</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/compel10.png" width="3050" height="1740" alt="Статусы обработки компонентов перед оформлением заказа" loading="lazy">
+				</div>
+			</div>
+		</section>
+
+		<a href="../magnitsborshik/" class="case-next button fullsize">
+			Магнит Сборщик
 			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 				<path
 					d="M17.5561 10.904L13.126 7.41924L14.3741 5.88525L22.0017 11.8852L14.3741 17.8853L13.126 16.3513L17.5562 12.8664H3V10.904H17.5561Z"
 					fill="white" />
 			</svg>
 		</a>
-	</section>
+	</main>
 </body>
 
 </html>

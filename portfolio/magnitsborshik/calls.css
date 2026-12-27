@@ -1,0 +1,159 @@
+@font-face {
+	font-family: CallMagnit;
+	src: url("../../assets/fonts/MagnitSans-Medium.ttf") format("truetype");
+	font-weight: 500;
+}
+.call-story {
+	width: 100%;
+	flex-shrink: 0;
+	position: relative;
+	overflow: hidden;
+	border-radius: var(--case-visual-radius);
+	background: #f2f2f2;
+	aspect-ratio: 3050 / 1740;
+}
+.call-story .call-research {
+	position: absolute;
+	right: 0;
+	height: 100%;
+	width: 50%;
+	object-fit: cover;
+	object-position: right;
+}
+.call-screen {
+	position: absolute;
+	top: 20%;
+	left: 19.4754%;
+	width: 21.7705%;
+	aspect-ratio: 664 / 1044;
+	overflow: hidden;
+	container-type: inline-size;
+	border-radius: 9% / 5.75%;
+	background: white;
+}
+.call-screen > *, .call-panel img {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	opacity: 0;
+}
+.call-screen > img:first-child, .call-panel img:first-child { opacity: 1; }
+.call-product, .call-scanned { clip-path: inset(15.71% 1.81% 9.4%); }
+.call-final { clip-path: inset(7.28% 1.81% 9.4%); }
+.call-screen .call-panel img {
+	inset: -84.0467% auto auto -1.875%;
+	width: 103.75%;
+	height: 203.11284%;
+	max-width: none;
+}
+.call-screen .call-nav {
+	opacity: 1;
+	clip-path: inset(90.61% 0 0);
+}
+
+.call-screen .call-banner,
+.call-screen .call-connecting-banner,
+.call-screen .call-ending-banner,
+.call-panel .call-time {
+	position: absolute;
+	inset: 7.28% 6% auto auto;
+	width: 33%;
+	height: 8.43%;
+	background: #529301;
+	color: white;
+	font: 500 4.82cqw/1 CallMagnit, sans-serif;
+	text-align: right;
+	display: grid;
+	align-items: center;
+}
+.call-screen .call-dim { background: rgb(0 0 0 / 60%); }
+.call-screen .call-panel {
+	opacity: 1;
+	inset: 41.37931% 1.80723% auto;
+	width: auto;
+	height: 49.23372%;
+	overflow: hidden;
+	background: white;
+	border-radius: 8.44cqw 8.44cqw 0 0;
+	transform: translateY(101%);
+}
+.call-screen .call-panel img {
+	inset: -84.0467% auto auto -1.875%;
+	width: 103.75%;
+	height: 203.11284%;
+	max-width: none;
+}
+.call-screen .call-nav {
+	opacity: 1;
+	clip-path: inset(90.61% 0 0);
+}
+
+.call-panel .call-time {
+	inset: 0 auto auto 45.85%;
+	height: 17.12%;
+	width: 17%;
+	background: white;
+	color: #8b8b8b;
+	text-align: center;
+}
+.call-spinner {
+	position: absolute;
+	top: 4.67%;
+	left: 30.47%;
+	width: 6.25%;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	background: conic-gradient(#999, #fafafa 26%, #999);
+	mask: radial-gradient(closest-side, transparent 76%, black 79%);
+	animation: call-spin .8s linear infinite;
+}
+@keyframes call-spin { to { transform: rotate(360deg); } }
+.call-screen .call-touch {
+	inset: auto;
+	width: 8%;
+	height: auto;
+	aspect-ratio: 1;
+	background: #ffffffaa;
+	border-radius: 50%;
+	box-shadow: 0 0 0 1px #0003, 0 0 3cqw #0003;
+}
+.call-screen .call-scan {
+	inset: 66% 21% auto;
+	width: 58%;
+	height: 13%;
+	background: white;
+	border-radius: 3cqw;
+	box-shadow: 0 1cqw 5cqw #0002;
+}
+.call-scan::before {
+	content: "";
+	position: absolute;
+	inset: 16% 9%;
+	background: repeating-linear-gradient(90deg, #222 0 .6cqw, transparent .6cqw 1cqw,
+		#222 1cqw 2.2cqw, transparent 2.2cqw 3cqw, #222 3cqw 3.4cqw,
+		transparent 3.4cqw 4.6cqw, #222 4.6cqw 5.4cqw, transparent 5.4cqw 6cqw);
+}
+.call-beam {
+	position: absolute;
+	left: -5%;
+	width: 110%;
+	height: 4%;
+	background: #ff2525;
+	box-shadow: 0 0 2cqw red;
+}
+.call-screen .call-white {
+	inset: 1.14943% 1.80723%;
+	width: auto;
+	height: auto;
+	border-radius: 7.5% / 4.70588%;
+	background: white;
+}
+@media (max-width: 600px) {
+	.call-story { aspect-ratio: 1 / 1.68; }
+	.call-screen { width: 53%; left: 23.5%; top: 5%; }
+	.call-story .call-research { width: 100%; height: 41%; bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.call-screen .call-scanned { opacity: 1; clip-path: none; }
+}

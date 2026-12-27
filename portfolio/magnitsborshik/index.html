@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<title>Магнит Сборщик — Витя Медведев</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+	<link rel="icon" href="../../assets/img/photo.png" />
+	<link rel="stylesheet" href="../../assets/css/global.css">
+	<link rel="stylesheet" href="../../assets/css/case.css">
+	<link rel="stylesheet" href="../../assets/css/image-zoom.css">
+	<link rel="stylesheet" href="../../assets/css/case-experiment.css">
+	<link rel="stylesheet" href="./rover.css">
+	<link rel="stylesheet" href="./frozen.css">
+	<link rel="stylesheet" href="./calls.css">
+	<script defer src="./calls.js"></script>
+	<script defer src="./rover.js"></script>
+	<script src="../../assets/js/theme.js"></script>
+	<script defer src="../../assets/js/backToTop.js"></script>
+	<script defer src="../../assets/js/image-zoom.js"></script>
+	<script defer src="../../assets/js/scrollReveal.js"></script>
+	<script defer src="../../assets/js/projectIconTilt.js"></script>
+	<script defer src="../../assets/js/caseProjectNav.js"></script>
+</head>
+
+<body>
+	<button class="theme-toggle" type="button" aria-label="Переключить тему"></button>
+	<button type="button" class="back-to-top">
+		<svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+			<path d="M13.096 6.44408L16.5808 10.8742L18.1147 9.62616L12.1148 1.99853L6.11475 9.62615L7.64872 10.8742L11.1336 6.44405L11.1336 21.0002L13.096 21.0002L13.096 6.44408Z" fill="#5a82fa" />
+		</svg>
+		Наверх
+	</button>
+
+	<main class="case-page">
+		<nav class="case-nav" aria-label="Навигация кейса">
+			<a href="../" class="back">Все проекты</a>
+		</nav>
+
+		<header class="case-hero">
+			<div class="case-hero__mark">
+				<img src="../../assets/img/magnit-sborka.png" alt="Магнит">
+			</div>
+			<div class="case-hero__meta">
+				<span>Mobile</span>
+				<span>B2B</span>
+				<span>2024 — сейчас</span>
+			</div>
+			<h1>Магнит Сборщик</h1>
+			<p class="case-hero__lead">Приложение для сборщиков заказов в магазинах и дарксторах Магнита</p>
+		</header>
+
+		<section class="mini-case" aria-labelledby="call-title">
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h2 id="call-title">Звонок клиенту</h2>
+					<p>Когда товара не было на полке, часть замен проходила без звонка клиенту. Мы изучили, что мешало сборщикам звонить, и встроили звонок в приложение, чтобы замену можно было согласовать прямо во время сборки.</p>
+				</header>
+			</div>
+
+			<div class="case-block case-block--result">
+				<header class="mini-case__header">
+					<h3 class="mini-case__subheading">Результаты</h3>
+					<p>Сравнили показатели трёх форматов на 6 и 21 ноября 2024 года.</p>
+				</header>
+				<div class="mini-case__metrics" aria-label="Рост доли звонков по заменам">
+					<span><b>+23%</b> средний рост доли звонков по заменам</span>
+				</div>
+			</div>
+
+			<div class="case-visual case-visual--image">
+				<img src="./img/zvonki1.png" width="3050" height="1740" alt="Сборщик звонит клиенту из заказа, сворачивает окно звонка и выбирает замену во время разговора">
+			</div>
+
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3 class="mini-case__subheading">Что мешало звонить</h3>
+					<p>В опросе сборщики рассказали, что клиенты часто не берут трубку, а в магазине бывает плохая связь.</p>
+					<p>Ручной звонок через обычную телефонию на ТСД давал сбои. Чтобы оформить замену во время разговора, сборщику приходилось переключаться между заказом и звонком. На это уходило время.</p>
+				</header>
+			</div>
+
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3 class="mini-case__subheading">Звонок внутри заказа</h3>
+					<p>Собрал прототип и показал его сборщикам. За две итерации спроектировал встроенный звонок. Сборщик может свернуть его, оформить замену в заказе и быстро вернуться к разговору.</p>
+				</header>
+				<div class="call-story">
+					<div class="call-screen" role="img" aria-label="Сборщик звонит клиенту, сворачивает звонок, сканирует замену и возвращается к разговору через зелёный баннер.">
+						<img src="./img/calls/1.png" alt="">
+						<img class="call-order" src="./img/calls/4.png" alt="">
+						<img class="call-product" src="./img/calls/5.png" alt="">
+						<img class="call-scanned" src="./img/calls/6.png" alt="">
+						<img class="call-final" src="./img/calls/9.png" alt="">
+						<span class="call-banner">00:00</span>
+						<span class="call-scan"><span class="call-beam"></span></span>
+
+						<span class="call-connecting-banner">Соединение</span>
+						<span class="call-ending-banner">Завершение</span>
+						<span class="call-dim"></span>
+						<div class="call-panel">
+							<img src="./img/calls/3.png" alt="">
+							<img class="call-return" src="./img/calls/7.png" alt="">
+							<span class="call-time">00:00</span>
+							<img class="call-connect" src="./img/calls/2.png" alt="">
+							<img class="call-end" src="./img/calls/8.png" alt="">
+							<span class="call-spinner"></span>
+						</div>
+						<img class="call-nav" src="./img/calls/9.png" alt="">
+						<span class="call-touch"></span>
+						<span class="call-white"></span>
+					</div>
+					<img class="call-research" src="./img/calls/research.png" alt="Опрос сборщиков о причинах пропуска звонков и динамика доли звонков по заменам">
+				</div>
+			</div>
+		</section>
+
+		<section class="mini-case" aria-labelledby="darkstore-navigation-title">
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h2 id="darkstore-navigation-title">Раскладка и группировка товаров</h2>
+					<p>В дарксторах сборщики искали товары по памяти и возвращались к одним и тем же полкам. Связали раскладку товара с маршрутом сборки, чтобы адреса были видны в приложении и заказ можно было собрать за один обход.</p>
+				</header>
+			</div>
+
+			<div class="case-block case-block--result">
+				<header class="mini-case__header">
+					<h3 class="mini-case__subheading">Результаты</h3>
+					<p>Данные по дарксторам, где запустили адресное хранение и сборку по маршруту.</p>
+				</header>
+				<div class="mini-case__metrics" aria-label="Результаты проекта">
+					<span>В <b>2 раза</b> сократилось время сборки заказа</span>
+					<span>На <b>15%</b> выросла доля заказов, собранных полностью без замен</span>
+				</div>
+			</div>
+
+			<div class="case-visual case-visual--image">
+				<img src="./img/adres1.png" alt="Сравнение экранов сборки заказа до и после группировки товаров">
+			</div>
+			<p class="mini-case__description">Экран сборки стал первым в приложении на дизайн-системе Магнита. Я инициировал переход и за год перевёл на неё всё приложение.</p>
+
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3 class="mini-case__subheading">Прототип в дарксторе</h3>
+					<p>Ходил в дарксторы, смотрел, как устроены проходы, и узнавал у сотрудников, как они называют полки. Собрал прототип и показал его сборщикам на месте. Вместе обсудили, как новый маршрут впишется в их работу.</p>
+				</header>
+			</div>
+
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h3 class="mini-case__subheading">Дарксторы и магазины</h3>
+					<p>Для дарксторов спроектировал задание «Раскладка». После приёмки сотрудник кладёт товар по адресу из приложения и сканирует QR-код полки. При сборке товары с одной полки идут вместе, а порядок в списке соответствует маршруту по складу.</p>
+					<p>В магазинах у полок нет адресов, поэтому сгруппировал товары по категориям. Заморозку вынес в конец списка, чтобы она не успела подтаять до передачи курьеру.</p>
+				</header>
+				<div class="case-visual case-visual--image">
+					<img src="./img/adres2.png" alt="Маркировка полок в дарксторе, список заданий и экран раскладки товара">
+				</div>
+			</div>
+		</section>
+
+		<section class="mini-case" aria-labelledby="rover-handoff-title">
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h2 id="rover-handoff-title">Выдача заказов роверам</h2>
+					<p>Спроектировал новый способ выдачи заказов. На экране крышка ровера открывается и закрывается, чтобы сборщик сразу видел, когда можно положить заказ в отсек.</p>
+				</header>
+				<div class="rover-story">
+					<div class="rover-stage" role="img" aria-label="На ТСД сборщик нажимает «Открыть крышку», загружает товары, закрывает крышку и отправляет робота.">
+						<div class="rover-terminal">
+							<div class="rover-display" aria-hidden="true">
+								<img src="./img/rover/step-1.png" alt="" width="640" height="1020">
+								<img class="rover-open" src="./img/rover/step-2.png" alt="">
+								<img class="rover-send" src="./img/rover/step-3.png" alt="">
+								<svg class="rover-illustration" viewBox="0 0 192 174" aria-hidden="true">
+									<defs>
+										<!-- В исходнике и белый фон, и жёлтая крышка имеют почти полный красный канал. -->
+										<filter id="rover-body-ink" color-interpolation-filters="sRGB">
+											<feColorMatrix values="0 0 0 0 .216
+											                       0 0 0 0 .141
+											                       0 0 0 0 .122
+											                       -1.29 0 0 0 1.278"/>
+										</filter>
+										<clipPath id="lid-outline">
+											<path d="M27 55 L120 55 Q128 55 127 63 L126 73 Q126 80 119 80 L23 80 Q17 80 18 73 L19 63 Q19 56 27 55Z"/>
+										</clipPath>
+									</defs>
+									<rect width="192" height="174" fill="white"/>
+									<image href="./img/rover/step-2.png" x="-220" y="-248" width="640" height="1020" filter="url(#rover-body-ink)"/>
+									<g transform="translate(8)">
+										<g class="rover-lid">
+											<image href="./img/rover/step-1.png" x="-228" y="-248" width="640" height="1020" clip-path="url(#lid-outline)"/>
+										</g>
+									</g>
+								</svg>
+								<span class="rover-loading">
+									<svg viewBox="0 0 36 36" aria-hidden="true">
+										<circle cx="18" cy="18" r="15.5" fill="none" stroke="white" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="78 20"/>
+									</svg>
+								</span>
+								<span class="rover-tap"></span>
+							</div>
+						</div>
+					</div>
+					<video src="./img/rover/test.mp4" autoplay muted loop playsinline disablepictureinpicture aria-label="Полевой тест выдачи заказа роверу"></video>
+				</div>
+			</div>
+		</section>
+
+		<section class="mini-case" aria-labelledby="frozen-handoff-title">
+			<div class="case-block">
+				<header class="mini-case__header">
+					<h2 id="frozen-handoff-title">Выдача заморозки</h2>
+					<p>Заметил, что после сборки заморозку убирают в морозильник и иногда забывают выдать вместе с заказом. Вместе с аналитиком оценили масштаб проблемы, и я предложил шторку с напоминанием в момент выдачи. Это помогло сократить убытки из-за недовложений.</p>
+				</header>
+				<div class="rover-story frozen-story">
+					<div class="rover-stage" role="img" aria-label="После нажатия «Выдать с кодом» появляется напоминание забрать заморозку из холодильника.">
+						<div class="rover-terminal">
+							<div class="rover-display" aria-hidden="true">
+								<img src="./img/order.png" width="640" height="1020" alt="">
+								<span class="rover-tap"></span>
+								<span class="frozen-shade"></span>
+								<img class="frozen-sheet" src="./img/frozen-sheet.png" width="640" height="744" alt="">
+							</div>
+						</div>
+					</div>
+					<figure class="frozen-photo">
+						<img src="./img/pickup.png" alt="Пакеты с собранными заказами под столом у витрины">
+						<figcaption>Заказы ждут курьера здесь. А теперь угадайте, к какому из них нужно достать ещё пакет из морозилки.</figcaption>
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<template id="picker-third-case-draft">
+			<section class="mini-case" aria-labelledby="third-case-title">
+				<div class="case-block">
+					<header class="mini-case__header">
+						<h2 id="third-case-title">Название третьего кейса</h2>
+						<p>Здесь будет описание задачи и решения.</p>
+					</header>
+					<div class="case-visual" role="img" aria-label="Место для изображений третьего кейса"></div>
+				</div>
+				<div class="case-block case-block--result">
+					<header class="mini-case__header">
+						<h3>Результаты</h3>
+						<p>Здесь будут результаты проекта.</p>
+					</header>
+				</div>
+			</section>
+		</template>
+		<a href="../magnittrud/" class="button fullsize case-next">
+			Магнит Труд
+			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+				<path d="M17.5561 10.904L13.126 7.41924L14.3741 5.88525L22.0017 11.8853L14.3741 17.8853L13.126 16.3513L17.5562 12.8664H3V10.904H17.5561Z" fill="white" />
+			</svg>
+		</a>
+	</main>
+</body>
+
+</html>
